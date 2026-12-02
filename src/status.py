@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Р¤РѕСЂРјРёСЂРѕРІР°РЅРёРµ СЃС‚СЂРѕРєРё СЃРѕСЃС‚РѕСЏРЅРёСЏ РґР»СЏ СѓС‡РµР±РЅРѕРіРѕ СЂРµРїРѕР·РёС‚РѕСЂРёСЏ."""
+"""Status helpers."""
 
 def format_status(version: str, deployed: bool) -> str:
-    """Р’РѕР·РІСЂР°С‰Р°РµС‚ С‡РµР»РѕРІРµРєРѕС‡РёС‚Р°РµРјРѕРµ СЃРѕСЃС‚РѕСЏРЅРёРµ РїСѓР±Р»РёРєР°С†РёРё."""
+    """Return publication status."""
     state = "deployed" if deployed else "draft"
     return f"{version}: {state}"
 
