@@ -1,4 +1,4 @@
-name: CI � code quality
+﻿name: CI — code quality
 
 on:
   push:
@@ -32,3 +32,4 @@ jobs:
 
       - name: Static analysis
         run: python -m pylint src/status.py --score=no
+
