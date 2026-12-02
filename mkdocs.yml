@@ -1,6 +1,6 @@
 site_name: DevOps Operations Handbook
-site_description: Учебная документация по проверке и публикации изменений
-site_author: "Войкин Вадим Евгеньевич"
+site_description: РЈС‡РµР±РЅР°СЏ РґРѕРєСѓРјРµРЅС‚Р°С†РёСЏ РїРѕ РїСЂРѕРІРµСЂРєРµ Рё РїСѓР±Р»РёРєР°С†РёРё РёР·РјРµРЅРµРЅРёР№
+site_author: "Р’РѕР№РєРёРЅ Р’Р°РґРёРј Р•РІРіРµРЅСЊРµРІРёС‡"
 repo_name: ceoOFhvh/devops-docs
 repo_url: https://github.com/ceoOFhvh/devops-docs
 
@@ -9,6 +9,6 @@ theme:
   locale: ru
 
 nav:
-  - Главная: index.md
-  - Эксплуатация: runbook.md
-  - Журнал инцидентов: incidents.md
+  - Р“Р»Р°РІРЅР°СЏ: index.md
+  - Р­РєСЃРїР»СѓР°С‚Р°С†РёСЏ: runbook.md
+  - Р–СѓСЂРЅР°Р» РёРЅС†РёРґРµРЅС‚РѕРІ: incidents.md
